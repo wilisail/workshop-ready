@@ -3,7 +3,7 @@ const companionImage = new URL('../assets/field-review-companion.jpg', import.me
 export default function WelcomeIntro({ onReview }: { onReview: () => void }) {
   return <section className="panel welcome-panel" aria-labelledby="welcome-title">
     <div className="welcome-art">
-      <img src={companionImage} width="1536" height="1342" decoding="async" alt="A robotic cat and a curious cat look at a tiny insect."/>
+      <img src={companionImage} width="1098" height="960" decoding="async" alt="A robotic tiger and a curious tiger cub look at a tiny insect."/>
     </div>
     <div className="welcome-copy">
       <span className="eyebrow">A public-health learning prototype</span>

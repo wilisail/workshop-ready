@@ -1,6 +1,6 @@
 # Wolbachia Field Review
 
-<img src="src/assets/field-review-companion.jpg" width="520" alt="A robotic cat and a curious cat look at a tiny insect."/>
+<img src="src/assets/field-review-companion.jpg" width="520" alt="A robotic tiger and a curious tiger cub look at a tiny insect."/>
 
 ## An extra pair of eyes for field review
 
