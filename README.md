@@ -22,6 +22,8 @@ Current verification concerns the software workflow: execution routes, offline u
 
 The image counter is fixed classical CV. The separate numeric ML learns from container observations and later QA outcomes; its current example uses synthetic data and does not show improvement over the constant baseline. Photo labels do not train these components or automatically feed the public-health model.
 
+**Field-usability limitation:** some photos require manual threshold and count-area adjustment. Researchers and field officers should not need to tune CV settings per image. Offline execution has been demonstrated, but low-effort counting across uncontrolled field scenes remains unvalidated. Future work includes guided capture, automatic quality/area/background handling and expert-reviewed calibration or detection, evaluated with scientists and field users. See the [current limitation, owner evidence and simple export workflow](docs/field-usability-and-owner-evidence.md).
+
 **Planned partnership:** seek scientific and field-user feedback on the question, observations, reference methods, outcome labels and study design; then evaluate an appropriate image method, numeric model and workflow usefulness on relevant new data. This is a proposed collaboration, not an established partnership or endorsement. Published research informs the purpose and requirements; field evidence must establish this tool's usefulness.
 
 See the [detailed testing scope](docs/photo-pilot-and-public-health-story.md#current-testing-scope-and-evidence-boundaries) and [scientific feedback plan](docs/photo-pilot-and-public-health-story.md#planned-scientific-partnership-and-feedback).

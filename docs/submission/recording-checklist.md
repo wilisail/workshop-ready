@@ -1,14 +1,14 @@
 # Later owner block: recording and submission
 
-Updated 30 November 2026: Wili supplied [phone screenshots](../mobile-owner-check-2026-11-30.md) showing connected/offline counts, saved review history and a return to hosted counting. Step 3 is not done. Remaining owner checks, video and submission stay pending.
+Updated 30 November 2026: Wili supplied [phone screenshots](../mobile-owner-check-2026-11-30.md) showing connected/offline counts, saved review history and a return to hosted counting. The current photo exercise is a reduced three-case personal learning demo. A supplied BEAD A1 audit records the initial refusal, calibrated hosted count of five and saved human confirmation. Owner results for the remaining dark-five and angled-ten cases are pending; the original ten-photo reference study and field trial remain deferred. See [current limits and evidence](../field-usability-and-owner-evidence.md).
 
 ## Work remaining
 
 | Owner action | Estimate | State |
 | --- | --- | --- |
 | Network/device check from 6A | 10–15 min original estimate | Phone evidence supplied; separate laptop check pending |
-| Disconnected device run from 6B | 20–30 min original estimate | Phone worker/review/reconnection evidence supplied; export/cold-restart evidence and laptop check pending |
-| Prepared photos, independent references and practical workflow trial from 6C | 30–60 min | Deferred; use available observations or keep the trial synthetic |
+| Disconnected device run from 6B | 20–30 min original estimate | Phone screenshots and generated-example audit exports supplied; full cold-restart and laptop evidence remain pending |
+| Original photo-reference and field protocol from 6C | 30–60 min original estimate | Deferred; current learning demo uses three illustrative cases, with calibrated A1 and saved review confirmed |
 | Walkthrough clarity review from 6E | 10–15 min | Deferred |
 | Record, upload and complete the submission/portfolio form | 30–45 min | Deferred; Firebase contest integration remains unmet |
 
@@ -22,6 +22,12 @@ The earlier full owner block was approximately 2–3 active hours in total, roun
 4. Load the synthetic QA examples. Prepare the synthetic counting study and descriptive run, synthetic prediction example and model evaluation, and an inspection queue. These can be prepared before recording; label any edited sequence accurately. No fixture becomes a real photograph or field trial.
 5. Use a self-entered demonstration reviewer/assignee label. For an accepted inspection task, choose an appropriate date on/after its planning date and state that it is a local rehearsal, not an external assignment.
 6. Keep the [timed narration](../demo-outline.md) beside the recording window. Its offline narration is conditional on the footage actually showing that run. If that run is unavailable, use its provided alternative wording.
+
+## Keep exports simple
+
+After the final saved human review, export one audit JSON for each image you want to retain. It includes earlier analyses, their settings and the review history already saved in that record. Three exports per image are not required; earlier snapshots are optional checkpoints. Keep original photos separately because the JSON omits image bytes.
+
+For the learning video, show selected results, review/history and one brief export action. Present manual calibration as a current usability limitation, rather than an autonomous field workflow. After the three photo cases, use synthetic Container QA and numeric ML screens, then briefly show Data & settings → Optional Firebase connection with its actual inactive/unverified status. Detailed controls and evidence are in the [short demo note](../field-usability-and-owner-evidence.md#remaining-short-demonstration).
 
 ## Record and review
 

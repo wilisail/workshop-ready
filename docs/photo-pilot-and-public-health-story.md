@@ -1,6 +1,6 @@
 # Ten-photo pilot and public-health storyline
 
-Updated: 30 November 2026. **The bead protocol is proposed, and no validated field study is claimed.** Phone execution evidence is recorded separately. Physical seed/bean-proxy photos have been supplied for a diagnostic exercise; their app-generated count/reference results remain unreviewed.
+Updated: 30 November 2026. **The ten-photo bead protocol below remains a proposed structured comparison.** The current owner learning exercise has been reduced to three illustrative seed-proxy cases. The BEAD A1 audit now records a default-setting refusal, a manually calibrated count of five and a saved human review of five. Separate/blinded photo-reference validation and a field study remain pending. See [field usability, owner evidence and export guidance](field-usability-and-owner-evidence.md).
 
 ## The measurement question
 
@@ -23,7 +23,13 @@ Established research gives the workflow its purpose and requirements. Successful
 
 The owner has supplied physical seed/bean-proxy photographs for a diagnostic exercise. App-generated count/reference exports for that batch have not yet been reviewed. Describe the actual material and conditions; use **Uploaded synthetic / test image** for this diagnostic category and select the matching report scope. Do not relabel seeds as prepared beads or biological larvae. The bead protocol below remains the proposed prepared-bead comparison.
 
+## Current practical limit
+
+Per-image threshold and count-area tuning is a burden for ordinary field staff. Offline computation alone does not resolve that usability problem. A1's calibrated success is a learning example, not proof that the counter is ready for untrained field use. Planned work with scientists and field users should evaluate guided capture, automatic quality checks and segmentation/detection or locked calibration profiles on relevant new data. The [detailed limitation and feedback target](field-usability-and-owner-evidence.md#future-usability-target-and-scientific-feedback) states what remains unimplemented.
+
 ## Take ten photos
+
+This is the original proposed reference protocol. The owner may complete the shorter three-case personal learning demo described above without completing this protocol.
 
 Use a plain matte background, separated beads and a frame in which all intended objects remain visible.
 
