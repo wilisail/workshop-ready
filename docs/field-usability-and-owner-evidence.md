@@ -12,6 +12,16 @@ The five-seed photograph initially failed with a textured background, a transpar
 
 Threshold and count-area changes are processing settings, not edits to the original photograph, training or fine-tuning of a learned model. Their required operator effort is still a product/usability limitation.
 
+## Root cause of the observed refusals
+
+The primary cause is the chosen image method and the preprocessing/automation not yet implemented. The current counter makes a global brightness/colour mask, groups connected selected pixels and applies simple size/shape rules. It does not recognise a seed or learn to separate seeds from wood, container markings or shadows. Low light reduces contrast and increases visible noise; touching objects can become one connected region. Its conservative acceptance rule can reject the whole count when candidate regions are irregular, boundary-clipped, oversized or too dense.
+
+The attached A2 audit records three completed hosted runs, using dark, colour-difference and light foreground modes. All returned countable=false and no accepted count, with saved candidate/rejection evidence. These are deliberate algorithm-level refusals, not a recorded Chrome crash, Vercel out-of-memory error or missing-internet response.
+
+Earlier device/model constraints and concern about memory influenced the decision to use a bounded, lightweight demonstration baseline. They do not establish that more capable CV is impossible on Chrome or Vercel. The original Chrome-managed model limitation is a separate path; this counter has no dependency on that managed model. Better automatic image-quality checks, segmentation, count-area selection and calibrated profiles are additional engineering and validation work, not capabilities already implemented and blocked by the network.
+
+The demonstration therefore separates successful execution from image-method adequacy. Moving the same weak foreground/grouping method to a server does not make it recognise objects better. Any replacement or local fallback still needs profiling and testing on its intended devices and scenes.
+
 ## Future usability target and scientific feedback
 
 The intended future experience is capture, automatic checking and a reviewable estimate, with clear recapture guidance or manual fallback when the evidence is inadequate.
@@ -29,13 +39,15 @@ Scientific partnership is proposed, not established. Expert feedback may change 
 
 ## Reduced owner learning exercise
 
-The owner has reduced the current exercise from the proposed ten-photo reference protocol to three illustrative cases: a normally lit five-seed image, a dark five-seed image and an angled ten-seed image. Use original counts, saved human reviews and actual execution labels; keep refusals and calibration attempts visible.
+The owner has reduced the current exercise to two illustrative cases: BEAD A1, a normally lit five-seed image, and BEAD A2, a dark five-seed image. The angled ten-seed case is skipped. No additional photo case is required for this short personal learning demo.
 
-The calibrated five-seed result and saved review are supported by the supplied audit. Owner results for the two remaining cases are not confirmed in the files reviewed for this note. A local diagnostic on smaller re-encoded photo copies found ten regions on the angled image with a selected area and lower threshold, while the dark/touching case remained unreliable. These diagnostics are calibration work, not independent accuracy measurements.
+A1 has a stored default-setting refusal, a manually calibrated hosted count of five and a saved human review of five. A2 has three stored hosted refusals and a saved operator reference count of five. The A2 export has an empty human-review list: the saved manual value is a reference declaration, not yet a linked human-review/override entry.
 
-No separate reference declarations exist in the attached image audits. Human reviews do not automatically become separate/blinded references or populate prepared-photo validation metrics. The original ten-photo protocol remains available as a future, more structured comparison; it is not required to finish this personal learning demo.
+To complete an explicit saved manual-review example, use Count & human review, enter Reviewed count 5 and a short note such as Automated count refused in low light; manual visible-object count 5, then Save human review. Export one final snapshot afterward if retaining that new review. The original failed analyses remain preserved.
 
-## What the four supplied JSON files show
+A2's manual reference was entered after analyses existed, with blinding declared unknown and independence declared by the operator. A1 has no separate reference declaration. None of A2's automated attempts returned an accepted count, so its reference does not create a complete automated/reference pair. These records demonstrate calibration, abstention and operator entry, not independent biological or field accuracy. The original ten-photo protocol remains available as a future structured comparison.
+
+## What the supplied JSON files show
 
 The exports were inspected as local attachments. Raw exports and image bytes have not been added to this public repository.
 
@@ -45,6 +57,7 @@ The exports were inspected as local attachments. Raw exports and image bytes hav
 | Same generated example, second export | One browser-worker count of eight; two reviews in total | Includes the original manual review and a review linked to the worker result |
 | Same generated example, latest export | Worker count of eight, then hosted count of eight; three reviews | Retains earlier history and adds the hosted result and its review |
 | Uploaded BEAD A1, final export | Hosted full-frame/threshold-130 refusal; hosted threshold-90 count of five in the selected area; human review of five linked to the successful analysis | One file already contains the failure, adjustment, result and confirmation |
+| Uploaded BEAD A2, current export | Three hosted refusals with dark, colour-difference and light modes; manual reference of five by Night operator; no saved human-review entries | Manual reference entry is confirmed; a saved override review would require the separate human-review action |
 
 For A1, both analyses refer to the same original image and reduced-pixel fingerprints. The successful settings were dark objects, threshold 90, minimum area 12, maximum area 10,000, and selected area left 44%, top 48%, width 22%, height 24%. The first run recorded 110 candidate regions and 101 rejected regions; the second recorded five candidates and zero rejected regions. These are saved algorithm results, not an independently verified field assessment.
 
@@ -65,6 +78,8 @@ For the video, a visible result, the separate saved review/history and one brief
 | Container QA | Load synthetic examples, then open one observation | Structured capture of source, date, stage counts, condition, temperature provenance and separately entered QA outcomes; unknown differs from zero |
 | Trends & modelling | Create synthetic prediction example, then Train and evaluate | Actual numeric logistic fitting and held-out comparison for later failed/satisfactory container QA; separate from image counting |
 | Data & settings | Scroll to Optional Firebase connection | Retained AI Logic + App Check adapter/configuration point and its actual inactive/unverified status |
+
+The owner also supplied the optional Firebase connection screenshot, visibly Inactive · not configured. It is sufficient to show the connector's current status; no activation is needed for this demonstration.
 
 The fixed synthetic ML example scores 60% accuracy against a 70% constant baseline and misses all three failed test containers. Show that weakness. Seed counts are not copied into biological-stage fields or automatically fed into this model. No dengue-impact prediction is demonstrated.
 

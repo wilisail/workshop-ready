@@ -1,6 +1,6 @@
 # Ten-photo pilot and public-health storyline
 
-Updated: 30 November 2026. **The ten-photo bead protocol below remains a proposed structured comparison.** The current owner learning exercise has been reduced to three illustrative seed-proxy cases. The BEAD A1 audit now records a default-setting refusal, a manually calibrated count of five and a saved human review of five. Separate/blinded photo-reference validation and a field study remain pending. See [field usability, owner evidence and export guidance](field-usability-and-owner-evidence.md).
+Updated: 30 November 2026. **The ten-photo bead protocol below remains a proposed structured comparison.** The current owner learning exercise uses two seed-proxy cases; the angled-ten case is skipped. A1's audit records a default-setting refusal, a calibrated count of five and a saved human review. A2's audit records hosted refusals and a manual reference of five; its linked human-review step is not present in the supplied export. Separate/blinded photo-reference validation and a field study remain pending. See [field usability, owner evidence and export guidance](field-usability-and-owner-evidence.md).
 
 ## The measurement question
 
@@ -21,7 +21,7 @@ The fixed synthetic ML example scores 60% accuracy against a 70% constant baseli
 
 Established research gives the workflow its purpose and requirements. Successful proxy counting cannot be extrapolated into accurate biological counting or public-health effectiveness. The missing bridge is evaluation with relevant observations and programme users.
 
-The owner has supplied physical seed/bean-proxy photographs for a diagnostic exercise. App-generated count/reference exports for that batch have not yet been reviewed. Describe the actual material and conditions; use **Uploaded synthetic / test image** for this diagnostic category and select the matching report scope. Do not relabel seeds as prepared beads or biological larvae. The bead protocol below remains the proposed prepared-bead comparison.
+Owner audit exports now support A1's calibrated count/review and A2's hosted refusals/manual-reference declaration. The two-case learning exercise is not an independently referenced field-accuracy dataset. Describe the actual material and conditions; use **Uploaded synthetic / test image** for this diagnostic category and select the matching report scope. Do not relabel seeds as prepared beads or biological larvae. The bead protocol below remains the proposed prepared-bead comparison.
 
 ## Current practical limit
 
@@ -29,7 +29,7 @@ Per-image threshold and count-area tuning is a burden for ordinary field staff. 
 
 ## Take ten photos
 
-This is the original proposed reference protocol. The owner may complete the shorter three-case personal learning demo described above without completing this protocol.
+This is the original proposed reference protocol. The owner may complete the shorter two-case personal learning demo described above without completing this protocol.
 
 Use a plain matte background, separated beads and a frame in which all intended objects remain visible.
 

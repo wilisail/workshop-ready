@@ -1,6 +1,6 @@
 # Later owner block: recording and submission
 
-Updated 30 November 2026: Wili supplied [phone screenshots](../mobile-owner-check-2026-11-30.md) showing connected/offline counts, saved review history and a return to hosted counting. The current photo exercise is a reduced three-case personal learning demo. A supplied BEAD A1 audit records the initial refusal, calibrated hosted count of five and saved human confirmation. Owner results for the remaining dark-five and angled-ten cases are pending; the original ten-photo reference study and field trial remain deferred. See [current limits and evidence](../field-usability-and-owner-evidence.md).
+Updated 30 November 2026: Wili supplied [phone screenshots](../mobile-owner-check-2026-11-30.md) showing connected/offline counts, saved review history and a return to hosted counting. The current photo exercise uses two cases. A1's audit records the initial refusal, calibrated hosted count of five and saved human confirmation. A2's audit records three hosted refusals and a manual reference of five; its saved human-review step remains absent from the supplied export. The angled-ten case is skipped. The Firebase connector screenshot has been supplied, visibly inactive/not configured; Container QA and ML screenshots are next. The original ten-photo reference study and field trial remain deferred. See [current limits and evidence](../field-usability-and-owner-evidence.md).
 
 ## Work remaining
 
@@ -8,7 +8,7 @@ Updated 30 November 2026: Wili supplied [phone screenshots](../mobile-owner-chec
 | --- | --- | --- |
 | Network/device check from 6A | 10–15 min original estimate | Phone evidence supplied; separate laptop check pending |
 | Disconnected device run from 6B | 20–30 min original estimate | Phone screenshots and generated-example audit exports supplied; full cold-restart and laptop evidence remain pending |
-| Original photo-reference and field protocol from 6C | 30–60 min original estimate | Deferred; current learning demo uses three illustrative cases, with calibrated A1 and saved review confirmed |
+| Original photo-reference and field protocol from 6C | 30–60 min original estimate | Deferred; current learning demo uses A1 and A2, with A1 review confirmed and A2 manual reference confirmed |
 | Walkthrough clarity review from 6E | 10–15 min | Deferred |
 | Record, upload and complete the submission/portfolio form | 30–45 min | Deferred; Firebase contest integration remains unmet |
 
@@ -27,7 +27,7 @@ The earlier full owner block was approximately 2–3 active hours in total, roun
 
 After the final saved human review, export one audit JSON for each image you want to retain. It includes earlier analyses, their settings and the review history already saved in that record. Three exports per image are not required; earlier snapshots are optional checkpoints. Keep original photos separately because the JSON omits image bytes.
 
-For the learning video, show selected results, review/history and one brief export action. Present manual calibration as a current usability limitation, rather than an autonomous field workflow. After the three photo cases, use synthetic Container QA and numeric ML screens, then briefly show Data & settings → Optional Firebase connection with its actual inactive/unverified status. Detailed controls and evidence are in the [short demo note](../field-usability-and-owner-evidence.md#remaining-short-demonstration).
+For the learning video, show selected results, review/history and one brief export action. Present manual calibration as a current usability limitation, rather than an autonomous field workflow. After the two photo cases, use synthetic Container QA and numeric ML screens, then briefly show Data & settings → Optional Firebase connection with its actual inactive/unverified status. Detailed controls and evidence are in the [short demo note](../field-usability-and-owner-evidence.md#remaining-short-demonstration).
 
 ## Record and review
 
