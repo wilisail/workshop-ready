@@ -100,6 +100,22 @@ select { appearance: none; background: transparent; border: 0; border-radius: 6p
 .inline-link, .table-link { color: #2c7883; font-size: inherit; background: transparent; padding: 0; }
 .inline-link:hover, .table-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .panel { background: #fff; border: 1px solid var(--border); border-radius: 8px; min-width: 0; overflow: hidden; }
+.welcome-panel { display: grid; grid-template-columns: minmax(230px,.85fr) minmax(0,1.15fr); align-items: stretch; }
+.welcome-art { display: grid; place-items: center; padding: 20px; background: #b6fbef; }
+.welcome-art img { display: block; width: 100%; height: auto; max-width: 360px; max-height: 340px; object-fit: contain; }
+.welcome-copy { min-width: 0; padding: 28px 30px; }
+.welcome-copy .eyebrow { display: block; font-size: .8125rem; line-height: 1.5; color: #476579; }
+.welcome-copy h2 { margin-top: 8px; font-size: clamp(1.5rem,2.2vw,2rem); line-height: 1.2; letter-spacing: -.025em; color: var(--navy); }
+.welcome-copy p { margin-top: 13px; font-size: 1rem; line-height: 1.65; color: #526174; }
+.welcome-copy .button-row { margin-top: 21px; }
+@media (max-width:700px) {
+  .welcome-panel { grid-template-columns: minmax(0,1fr); }
+  .welcome-art { padding: 16px; }
+  .welcome-art img { max-width: 310px; max-height: 260px; }
+  .welcome-copy { padding: 22px 20px; }
+  .welcome-copy h2 { font-size: 1.5rem; }
+  .welcome-copy .button-row { gap: 10px; }
+}
 .panel-title { display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 20px 22px 17px; }
 .panel-title p { font-size: .8125rem; color: #71808f; line-height: 1.5; margin-top: 4px; }
 .subtle-button { padding: 5px 0; background: transparent; color: #447789; font-size: .8125rem; font-weight: 500; white-space: nowrap; }
@@ -323,3 +339,4 @@ dt { color: #8593a1; } dd { color: #50687d; margin: 0; overflow-wrap: anywhere; 
 @media(max-width:1200px) { .photo-workspace-intro { flex-wrap: wrap; } }
 @media(max-width:700px) { .photo-workspace-intro { gap: 15px; } .photo-workspace-intro .button-row { width: 100%; } .photo-runtime { grid-template-columns: 1fr; gap: 15px; padding: 16px; } .photo-runtime select { font-size: .8125rem; } .image-workspace-tabs { gap: 2px; } .image-workspace-tabs button { padding: 10px; font-size: .8125rem; } .image-workspace-tabs button span { display: block; margin: 4px 0 0; font-size: .6875rem; } .photo-first-image { padding: 35px 20px; } .photo-first-image p { font-size: .875rem; } .photo-file-picker { padding: 18px 13px; } .photo-import-dialog { padding: 20px; } .photo-import-dialog .form-grid { grid-template-columns: 1fr; gap: 0; } .photo-import-dialog .form-grid label { margin-top: 17px; } .photo-audit-events { padding: 0 16px 16px; } .photo-audit-events article { flex-wrap: wrap; } .photo-audit-events time { margin-left: 26px; } .photo-audit-panel>.panel-title { flex-wrap: wrap; } }
 @media (prefers-reduced-motion:reduce) { *,*::before,*::after { transition: none!important; scroll-behavior: auto!important; } }
+

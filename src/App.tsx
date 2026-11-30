@@ -5,6 +5,7 @@ import type { IconName } from './components/Icon.tsx';
 import CaseChart from './components/CaseChart.tsx';
 import BeadSample from './components/BeadSample.tsx';
 import PhotoWorkspace from './components/PhotoWorkspace.tsx';
+import WelcomeIntro from './components/WelcomeIntro.tsx';
 import NetworkStatus from './components/NetworkStatus.tsx';
 import OfflinePreparation from './components/OfflinePreparation.tsx';
 import UserGuide from './components/UserGuide.tsx';
@@ -146,7 +147,7 @@ export default function App() {
   }
   function overview() {
     return <>
-      <section className="guide-entry"><div><strong>New to this workspace?</strong><p>Follow the connected and offline walkthrough. No Firebase setup is needed.</p></div><a className="button secondary" href="#guide">Read the walkthrough</a></section>
+      <WelcomeIntro onReview={() => { setImageTab('photos'); navigate('review'); }}/>
       <div className="metric-grid">
         <article className="metric"><div><span>Locations in view</span><Icon name="pin" size={18}/></div><strong>{locations.length.toString().padStart(2,'0')}</strong><p>Fictional release locations</p></article>
         <article className="metric"><div><span>Container observations</span><Icon name="layers" size={18}/></div><strong>{observations.length}</strong><p>{reviewed.length} reviewed · {observations.filter(o => o.status === 'rejected').length} rejected</p></article>
@@ -203,3 +204,4 @@ export default function App() {
     {toast && <div className="toast" role="status"><Icon name="check" size={18}/><span>{toast}</span><button className="icon-button" onClick={() => setToast('')} aria-label="Dismiss notification"><Icon name="close" size={16}/></button></div>}
   </div>;
 }
+
