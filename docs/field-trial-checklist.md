@@ -4,11 +4,13 @@ Step 6C owner block: approximately 30–60 minutes once the implementation is re
 
 ## What to bring later
 
-- A small starter batch, for example 5–10 prepared bead photos, with counts obtained separately from the computed estimate. This is a practical starting quantity, not a statistical sufficiency threshold.
+- The [concrete ten-photo pilot](photo-pilot-and-public-health-story.md): three bead setups (five, ten and fifteen beads) photographed under three conditions, plus one empty setup. All references must be actually checked on each photo before computation. This is an engineering pilot, not a statistical sufficiency threshold.
 - A physical setup/container-and-batch reference for each image. Repeated photos of the same arrangement keep the same unit reference. A copied image does not become another independent unit.
 - Available dated public-health observations or programme records for a manual data-entry trial. If none are available, keep the exercise labelled a synthetic rehearsal and leave the actual field trial pending.
 
 Blank worksheets: [photo references](templates/photo-reference-sheet.csv) and [public-health observations](templates/public-health-trial-sheet.csv). They contain headers only: no invented observations or reference counts. They are recording aids, not an automatic import format.
+
+The linked [pilot and storyline](photo-pilot-and-public-health-story.md) also maps every Separate reference count field to an example and explains the public-health connection. Bead quantities are counting-test conditions, not a model of dengue reduction.
 
 ## 1. Prepare and record references
 
