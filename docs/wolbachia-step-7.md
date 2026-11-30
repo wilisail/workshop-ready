@@ -1,8 +1,8 @@
 # Step 7: final QA and demonstration/submission preparation
 
-Updated: 27 November 2026 (WIB).
+Updated: 30 November 2026 (WIB).
 
-**The implementer's QA and preparation are complete, pushed to main and verified in CI. Owner checks, recording/upload and final submission remain deferred.** Nothing has been submitted to Devpost or YouTube. The [submission pack](submission/README.md) contains the evaluator guide, timed narration, project draft and recording checklist.
+**The implementer's QA and preparation are complete, pushed to main and verified in CI. Owner phone evidence for connected/offline counting and reconnection is supplied; the remaining checks, recording/upload and final submission remain pending.** Nothing has been submitted to Devpost or YouTube. The [submission pack](submission/README.md) contains the evaluator guide, timed narration, project draft and recording checklist.
 
 ## Final software verification
 
@@ -24,6 +24,10 @@ A newly generated eight-bead example was counted from its pixels. The saved resu
 The deployed app source is [`8ca9f9940aab5e52242c8435fd2af8f61eb301dc`](https://github.com/wilisail/workshop-ready/commit/8ca9f9940aab5e52242c8435fd2af8f61eb301dc), offline build `4ec87068b33c`, deployment `dpl_5hAw2bdAQFnMZGap9Zydn1QHs8xv` (**READY**). Step 7 adds tests/documents only; its local production build retains that same offline identifier. No new application deployment or access/visibility change is needed for the pack.
 
 The source repository is public and GitHub reports **MIT**. Browser-local records do not provide multi-user sync, institutional storage, authentication or a shared database. The evaluator instructions describe the actual paths and recovery limits.
+
+## Owner phone follow-up — 30 November 2026
+
+The owner supplied screenshots showing 10/10 cached assets, no-internet/browser-offline indicators, a computed count of eight in the phone's worker, saved review/analysis history and a later Vercel count of eight. [The evidence note](mobile-owner-check-2026-11-30.md) separates these observations from unconfirmed export/cold-restart and laptop checks. Step 3 is explicitly not done. No field validation or new provider integration is inferred.
 
 ## Contest requirements check
 
@@ -53,10 +57,10 @@ Independent preparation is finished. These checks do not complete the owner's pe
 
 | Check/action | Estimate | State |
 | --- | --- | --- |
-| Network/device check | 10–15 min | Deferred |
-| Disconnected laptop confirmation | 20–30 min | Deferred |
+| Network/device check | 10–15 min original estimate | Owner phone service/hosted-count screenshots supplied; laptop check pending |
+| Disconnected device confirmation | 20–30 min original estimate | Owner phone offline-worker/review/reconnection screenshots supplied; export/cold restart and laptop confirmation pending |
 | Photos, references and available public-health workflow trial | 30–60 min | Deferred |
 | Walkthrough clarity | 10–15 min | Deferred |
 | Record, review, upload and complete final form | 30–45 min | Deferred; no video/submission URL yet |
 
-Roughly 2–3 active owner hours, rounded. Real-photo errors, practical usefulness and owner-device compatibility stay pending until that evidence exists. The recording's optional alternative wording keeps these boundaries intact if disconnected footage is unavailable.
+The earlier full owner block was roughly 2–3 active hours, rounded; the supplied phone evidence now covers parts of its connected/offline checks. Real-photo errors, practical usefulness and owner-device compatibility stay pending until that evidence exists. The recording's optional alternative wording keeps these boundaries intact if disconnected footage is unavailable.

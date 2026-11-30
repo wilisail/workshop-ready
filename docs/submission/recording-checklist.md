@@ -1,18 +1,18 @@
 # Later owner block: recording and submission
 
-Wili's work remains deferred. Preparation is available now; this page does not mark any owner check, video or submission complete.
+Updated 30 November 2026: Wili supplied [phone screenshots](../mobile-owner-check-2026-11-30.md) showing connected/offline counts, saved review history and a return to hosted counting. Step 3 is not done. Remaining owner checks, video and submission stay pending.
 
 ## Work remaining
 
 | Owner action | Estimate | State |
 | --- | --- | --- |
-| Network/device check from 6A | 10–15 min | Deferred |
-| Disconnected laptop run from 6B | 20–30 min | Deferred |
+| Network/device check from 6A | 10–15 min original estimate | Phone evidence supplied; separate laptop check pending |
+| Disconnected device run from 6B | 20–30 min original estimate | Phone worker/review/reconnection evidence supplied; export/cold-restart evidence and laptop check pending |
 | Prepared photos, independent references and practical workflow trial from 6C | 30–60 min | Deferred; use available observations or keep the trial synthetic |
 | Walkthrough clarity review from 6E | 10–15 min | Deferred |
 | Record, upload and complete the submission/portfolio form | 30–45 min | Deferred; Firebase contest integration remains unmet |
 
-Approximately 2–3 active hours in total, rounded. Findings may require follow-up. Collection and upload delays are additional. [The photo/field checklist](../field-trial-checklist.md) contains the later evidence inputs.
+The earlier full owner block was approximately 2–3 active hours in total, rounded; the phone screenshots now cover parts of its connected/offline checks. Findings may require follow-up. Collection and upload delays are additional. [The photo/field checklist](../field-trial-checklist.md) contains the later evidence inputs.
 
 ## Prepare the demonstration profile
 

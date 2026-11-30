@@ -1,6 +1,6 @@
 # Wolbachia Field Review: demonstration and submission pack
 
-Prepared: 27 November 2026 (WIB). **Preparation is ready; no video has been recorded/uploaded and no contest entry has been submitted by this step.** Owner checks remain deferred.
+Prepared: 27 November 2026 (WIB). **Preparation is ready; no video has been recorded/uploaded and no contest entry has been submitted by this step.** Phone connected/offline/reconnection screenshots have since been supplied; the remaining owner checks stay pending.
 
 | Material | Use |
 | --- | --- |
@@ -8,6 +8,7 @@ Prepared: 27 November 2026 (WIB). **Preparation is ready; no video has been reco
 | [Timed demo and English narration](../demo-outline.md) | A three-minute recording sequence; use only claims supported by the footage |
 | [Devpost draft](devpost-draft.md) | Copy-ready project description, technology disclosure and remaining fields |
 | [Owner recording checklist](recording-checklist.md) | The later record/upload/submit block and checks still outstanding |
+| [Owner phone evidence, 30 November](../mobile-owner-check-2026-11-30.md) | Supplied screenshot observations, offline mechanism and remaining test limits |
 | [Step 7 evidence](../wolbachia-step-7.md) | Test results, deployed source, live evaluator check and contest requirement gap |
 
 Start at the [public guide](https://workshop-ready-theta.vercel.app/#guide). The [source repository](https://github.com/wilisail/workshop-ready) is public and GitHub detects its MIT licence. No evaluator account, Firebase configuration or API key is required for the delivered small-counter workflow.
@@ -22,5 +23,5 @@ The app and preparation are usable as a prototype demonstration. **The required 
 
 - Public YouTube video URL: **pending owner recording/upload**.
 - Final entrant/team details and any prior-work/usage details not established by the repository: **owner confirmation**.
-- Laptop/offline check, prepared photos and references, available field trial and clarity review: **deferred**, not replaced by software rehearsals.
+- Phone execution/reconnection screenshots: **supplied**. Separate laptop confirmation, unconfirmed export/cold-restart evidence, prepared photos/references, field trial and clarity review: **pending**.
 - Final contest submission and its confirmation/link: **pending**. Nothing has been submitted.
