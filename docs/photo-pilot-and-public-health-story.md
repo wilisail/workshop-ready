@@ -1,10 +1,27 @@
 # Ten-photo pilot and public-health storyline
 
-Prepared: 30 November 2026. **This is a proposed owner-run protocol, not collected observations or a validated field study.** Phone execution evidence is already recorded separately; Step 3 photo/reference measurements remain pending.
+Updated: 30 November 2026. **The bead protocol is proposed, and no validated field study is claimed.** Phone execution evidence is recorded separately. Physical seed/bean-proxy photos have been supplied for a diagnostic exercise; their app-generated count/reference results remain unreviewed.
 
 ## The measurement question
 
 Can the small counter estimate visible bead counts from phone photographs, using a fixed method and honest comparison with separately obtained reference counts? The beads test the image/count/review pipeline. They do not represent measured Wolbachia prevalence or dengue cases.
+
+## Current testing scope and evidence boundaries
+
+**The public-health ML and photo counter are separate tracks.** The counter applies fixed classical CV rules to pixels. The numeric model learns from earlier container observations and separately entered later QA outcomes. Saving photo references does not train either component, and photo results do not automatically enter the QA/model dataset.
+
+| Track | Current testing scope | Evidence still required |
+| --- | --- | --- |
+| Software and network workflow | Automated/controlled checks of hosted and browser execution, routing, offline preparation/reopening, local records, review history and exports; owner phone execution evidence is recorded separately | Completed owner photo-reference/count exports and a practical field-workflow evaluation |
+| Photo counter | Generated proxies and controlled software cases; a physical-photo pilot compares computed counts with separately obtained manual references | Measured errors for the actual uploaded photos; biological detector validation before any automated larvae-count claim |
+| Public-health numeric ML | Local logistic-regression fitting and held-out evaluation on explicitly synthetic container QA examples | Appropriate real observations, later outcome labels, expert review and evaluation on new data |
+| Public-health value | Published Wolbachia research informs the intended observations, context and questions | Evidence that the tool is useful for programme staff; no dengue-impact or improved-health-outcome result is established by these tests |
+
+The fixed synthetic ML example scores 60% accuracy against a 70% constant baseline and misses all three failed test containers. It demonstrates training and evaluation, not improved prediction. Its target is later failed/satisfactory container QA, not Wolbachia infection or dengue reduction.
+
+Established research gives the workflow its purpose and requirements. Successful proxy counting cannot be extrapolated into accurate biological counting or public-health effectiveness. The missing bridge is evaluation with relevant observations and programme users.
+
+The owner has supplied physical seed/bean-proxy photographs for a diagnostic exercise. App-generated count/reference exports for that batch have not yet been reviewed. Describe the actual material and conditions; use **Uploaded synthetic / test image** for this diagnostic category and select the matching report scope. Do not relabel seeds as prepared beads or biological larvae. The bead protocol below remains the proposed prepared-bead comparison.
 
 ## Take ten photos
 
@@ -58,6 +75,20 @@ The same person may photograph, manually count and run the counter. A second per
 Use **New counting study** with bead-proxy origin if carrying these actual bead-photo pairs into Study & review. Copy the photo/unit references and paired counts deliberately; there is no automatic photo-to-study import. Keep any synthetic example study separate.
 
 For **Container QA**, use available real observations with their source/date/origin, or retain a clearly labelled synthetic rehearsal. Do not place bead counts into biological larva/pupa fields. A future biological image method would need its own appropriate validation; current biological images are manual-review material.
+
+## Planned scientific partnership and feedback
+
+**Status: a proposed next step. This plan does not claim an established scientific partnership, external validation or endorsement.** Seek feedback from entomologists/vector-control scientists, epidemiologists or public-health researchers, and programme field staff.
+
+The proposed collaboration would:
+
+1. Review the operational question and intended use: which observations matter, what later QA outcome is meaningful, and what a field officer should inspect or decide.
+2. Review the form, stage definitions, observation timing, temperature basis, reference-count method, unit grouping and missing-data handling. Expert feedback may change the features, target or method.
+3. Agree on an appropriate pilot with relevant data and separately supported references/outcome labels. Specify evaluation units, sampling, permissions and data access before collecting a new field dataset.
+4. Evaluate a suitable image method against those references and the numeric ML against simple baselines using new held-out groups. Report exclusions, uncertainty, missed failures and false alarms; retain a fresh evaluation set after tuning.
+5. Test workflow usefulness with staff: completeness and traceability of records, checking time, review workload, offline failures and follow-up decisions. Operational improvement requires its own measured evidence.
+
+Record feedback, resulting changes, unresolved questions and protocol/model versions. Keep public-health impact evaluation separate from software success, proxy-count accuracy and container-QA prediction. Findings and any partner attribution should reflect what collaborators actually reviewed and agreed to.
 
 ## Scientific narrative
 

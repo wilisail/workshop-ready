@@ -52,13 +52,23 @@ Another challenge was keeping evidence types distinct: generated fixtures, uploa
 
 These are software results. Actual prepared-photo accuracy, owner-laptop confirmation and practical field usefulness remain pending. The fixed synthetic model scores 60% accuracy versus a 70% constant baseline and misses three failed test containers; no predictive improvement is claimed.
 
+## Current testing scope
+
+Verification currently covers software behaviour and the cloud/offline review workflow. The physical-photo pilot evaluates the counting component only; separately obtained references and exported computed pairs are required before reporting its errors. Successful seed/bead-proxy tests do not establish biological image accuracy or public-health effectiveness.
+
+The public-health numeric ML is separate from the fixed-rule photo counter. Its synthetic example demonstrates fitting and evaluation, not useful field prediction. Published Wolbachia research informs the workflow's purpose and measurement requirements; it does not validate our counter, model or operational benefit. See the [testing scope and evidence boundaries](../photo-pilot-and-public-health-story.md#current-testing-scope-and-evidence-boundaries).
+
 ## What we learned
 
 Local execution and hosted execution are deployment choices; model learning is a different question. A useful prototype must also preserve uncertainty, the source of a count, repeated-unit structure and the reason for a human decision. A successful demonstration pipeline does not establish field validity.
 
 ## What's next
 
-Run the deferred laptop/photo/workflow checks, obtain independently supported references with domain collaborators, and evaluate usefulness on new observations. Any detector replacement needs appropriate validation. Shared storage, field-device ingestion, intranet deployment and provider activation are separate future work.
+Complete the deferred owner laptop/photo/workflow checks. Seek feedback and potential partnership with entomologists/vector-control scientists, public-health researchers and field staff. Scientific partnership is a proposed next step; no established collaboration, external validation or endorsement is claimed.
+
+Use that feedback to review the operational question, observation fields, reference method, later outcome labels and evaluation design. Then agree on a relevant-data pilot, test an appropriate image method and numeric model against references/baselines, and measure workflow usefulness such as record completeness, checking time and review workload. Retain feedback, changes and unresolved questions alongside the protocol/model versions. Public-health impact requires its own evidence beyond software or proxy-count tests. The [scientific feedback plan](../photo-pilot-and-public-health-story.md#planned-scientific-partnership-and-feedback) details these steps.
+
+Shared storage, field-device ingestion, intranet deployment and provider activation are separate future work.
 
 ## Built with
 

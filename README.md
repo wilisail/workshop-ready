@@ -6,7 +6,17 @@ A research prototype for **release-container checks, reviewable observations and
 
 **Delivery goals:** network visibility, a practical public-health collection/review trial, and cloud-first processing with local fallback. Firebase is an optional connector point. Owner-operated laptop/photo checks are scheduled after implementation. See the [remaining steps, owners and hours](docs/remaining-steps-and-goals.md).
 
-**Current demonstration:** prepared bead images, fictional locations and synthetic records. The image counter runs on Vercel or in a browser worker. Container records, study checks, numeric model evaluation and inspection planning are implemented. Field cameras, biological image validation, intranet deployment, shared storage and live Firebase verification are later or unfinished work.
+**Current demonstration:** generated bead proxies, an uploaded-image testing workspace, fictional locations and synthetic records. The image counter runs on Vercel or in a browser worker. Container records, study checks, numeric model evaluation and inspection planning are implemented. Field cameras, biological image validation, intranet deployment, shared storage and live Firebase verification are later or unfinished work.
+
+### Current testing scope and future scientific feedback
+
+Current verification concerns the software workflow: execution routes, offline use, local records, human review and exports. Physical-photo count accuracy remains pending until separately obtained references and computed results are recorded and reviewed. A successful proxy test does not establish accurate larvae counting or a public-health benefit.
+
+The image counter is fixed classical CV. The separate numeric ML learns from container observations and later QA outcomes; its current example uses synthetic data and does not show improvement over the constant baseline. Photo labels do not train these components or automatically feed the public-health model.
+
+**Planned partnership:** seek scientific and field-user feedback on the question, observations, reference methods, outcome labels and study design; then evaluate an appropriate image method, numeric model and workflow usefulness on relevant new data. This is a proposed collaboration, not an established partnership or endorsement. Published research informs the purpose and requirements; field evidence must establish this tool's usefulness.
+
+See the [detailed testing scope](docs/photo-pilot-and-public-health-story.md#current-testing-scope-and-evidence-boundaries) and [scientific feedback plan](docs/photo-pilot-and-public-health-story.md#planned-scientific-partnership-and-feedback).
 
 ## 1. Network system setup
 
