@@ -1,0 +1,21 @@
+digraph tabs {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.4, ranksep=0.5, fontname="DejaVu Sans", fontsize=16, label="Wolbachia Field Review: current tab functions", labelloc=t];
+  node [shape=box, style="rounded", color="black", fontcolor="black", fontname="DejaVu Sans", fontsize=12, margin="0.16,0.12"];
+  edge [color="black", fontname="DejaVu Sans", fontsize=10];
+  image [label="Image review\nPhoto + CV on Vercel / browser"];
+  review [label="Estimate or refusal\nSeparate human review + local audit"];
+  qa [label="Container QA\nEntered stages, conditions, sources\nLater outcomes assessed separately"];
+  study [label="Study & review\nQuestion, method + fixed input snapshot"];
+  model [label="Trends & modelling\nNumeric logistic fit + held-out evaluation"];
+  planning [label="Inspection planning\nExplicit rules + recorded human decisions"];
+  settings [label="Data & settings\nRouting, offline preparation\nOptional Firebase: inactive"];
+  image -> review;
+  review -> qa [style=dashed, label="Manual source reference only\nNo automatic photo-to-QA transfer"];
+  qa -> study;
+  study -> model;
+  qa -> planning;
+  study -> planning [label="Optional study evidence"];
+  settings -> image [label="Execution policy"];
+  {rank=same; image; settings;}
+  {rank=same; model; planning;}
+}

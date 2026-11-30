@@ -233,6 +233,10 @@ td>strong { color: #30476b; }
 .counter-controls { padding: 15px 17px; border-top: 1px solid #c4c7d3; }
 .counter-controls summary { color: #343864; cursor: pointer; font-weight: 600; font-size: .8125rem; }
 .counter-controls .helper { margin: 12px 0; }
+.counter-presets { margin-bottom: 16px; }
+.counter-presets > p:first-child { margin-top: 0; }
+.counter-presets .button-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.counter-presets .button { min-height: 44px; font-size: 1rem; }
 .counter-options { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px 12px; }
 .counter-options label { font-size: .75rem; margin: 6px 0; }
 .counter-options input, .counter-options select { width: 100%; min-width: 0; border: 1px solid #b4b8ca; padding: 8px; background: #fff; border-radius: 2px; font: inherit; font-size: .8125rem; }

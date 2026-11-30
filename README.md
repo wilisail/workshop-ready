@@ -10,7 +10,7 @@ Use cloud-first counting, with local fallback after preparing your browser for o
 
 Today we test counting with proxies and explore container-QA machine learning using synthetic data. Scientific and field-user feedback will guide future validation.
 
-[Open the live dashboard](https://workshop-ready-theta.vercel.app/) · [User walkthrough](docs/user-walkthrough.md) · [Demo and submission pack](docs/submission/README.md) · [Technical guide and setup](docs/technical-guide.md) · [Three goals and current workplan](docs/remaining-steps-and-goals.md) · [MIT licence](LICENSE)
+[Open the live dashboard](https://workshop-ready-theta.vercel.app/) · [User walkthrough](docs/user-walkthrough.md) · [Demo and submission pack](docs/submission/README.md) · [Tab process diagram](docs/tab-process-architecture.md) · [Technical guide and setup](docs/technical-guide.md) · [Three goals and current workplan](docs/remaining-steps-and-goals.md) · [MIT licence](LICENSE)
 
 **Delivery goals:** network visibility, a practical public-health collection/review trial, and cloud-first processing with local fallback. Firebase is an optional connector point. Owner-operated laptop/photo checks are scheduled after implementation. See the [remaining steps, owners and hours](docs/remaining-steps-and-goals.md).
 
@@ -24,7 +24,7 @@ The image counter is fixed classical CV. The separate numeric ML learns from con
 
 **Field-usability limitation:** some photos require manual threshold and count-area adjustment. Researchers and field officers should not need to tune CV settings per image. Offline execution has been demonstrated, but low-effort counting across uncontrolled field scenes remains unvalidated. Future work includes guided capture, automatic quality/area/background handling and expert-reviewed calibration or detection, evaluated with scientists and field users. See the [current limitation, owner evidence and simple export workflow](docs/field-usability-and-owner-evidence.md).
 
-The observed dark-photo failures are completed algorithm-level refusals caused by simple foreground/grouping rules and missing automatic adaptation, not recorded Chrome/Vercel crashes. Earlier memory/model constraints influenced the lightweight scope; they do not make stronger offline CV impossible. The owner's short photo demo now uses A1's calibrated count and A2's refusal/manual-reference example; the angled-ten case is skipped.
+The observed dark-photo failures are completed algorithm-level refusals caused by simple foreground/grouping rules and missing automatic adaptation, not recorded Chrome/Vercel crashes. Earlier memory/model constraints influenced the lightweight scope; they do not make stronger offline CV impossible. The owner's short photo demo now uses A1's calibrated count and A2's refusal with a saved manual review; the angled-ten case is skipped.
 
 **Planned partnership:** seek scientific and field-user feedback on the question, observations, reference methods, outcome labels and study design; then evaluate an appropriate image method, numeric model and workflow usefulness on relevant new data. This is a proposed collaboration, not an established partnership or endorsement. Published research informs the purpose and requirements; field evidence must establish this tool's usefulness.
 

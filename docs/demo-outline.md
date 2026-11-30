@@ -1,57 +1,43 @@
-# Wolbachia Field Review: three-minute demo and narration
+# Three short voice recordings for the screenshot demo
 
-Prepared 27 November 2026 (WIB). This replaces the old workshop-notes outline. **Recording and publication remain pending.** Start from the [submission pack](submission/README.md) and [recording checklist](submission/recording-checklist.md).
+Updated 30 November 2026 (WIB). This replaces the longer rehearsal script with the owner's two-photo learning demo. Record three separate voice notes, at a relaxed pace, roughly 50–60 seconds each. Pause briefly between paragraphs. Read only the spoken paragraphs. The edit will follow the actual recordings. Final narration, YouTube URL and submission are still pending.
 
-Use a demonstration profile and keep synthetic/generated labels visible. Prepare the QA examples, study/model runs and inspection queue before recording if needed, and describe prepared screens accurately. Show a fresh count and the actual processing source. The offline scene below is conditional on recording that actual disconnected run; the owner's laptop check is still deferred.
+## Batch 1 — welcome, network and local fallback
 
-## Recording sequence
+Hi, this is Wolbachia Field Review, a personal learning prototype for public-health field work. I wanted to explore three things: clear network behaviour, traceable observations, and local fallback when the internet disappears.
 
-| Time | Show | Evidence to retain |
+The normal route sends a reduced image to Vercel for counting. After preparing the browser online, the small counter can also run on the phone itself. These screenshots show an offline count of eight, a saved human review, and a later return to hosted counting.
+
+The original photos and records stay in this browser. Reconnecting enables cloud processing again; it does not synchronise records to a shared database.
+
+## Batch 2 — photo tests, human review and Container QA
+
+The image review tab tests counting with seeds as stand-ins, rather than biological field samples. In the bright photo, restricting the count area and adjusting the brightness threshold produced five marked objects. In low light, the method refused a count, and I saved a manual review of five while keeping those failed attempts.
+
+This is a simple computer-vision baseline, not a trained larvae detector. Lighting presets reduce typing, but do not solve poor contrast or touching objects.
+
+Container QA is a separate record form. It stores stage counts, conditions, temperature and separately assessed outcomes. Here the records are synthetic, and missing information stays different from zero.
+
+## Batch 3 — numeric ML, connector and next work
+
+Trends and modelling is where the numeric machine learning happens. It uses earlier container observations to learn about later QA outcomes, with separate held-out groups for evaluation.
+
+In this synthetic example, the logistic model scored sixty percent accuracy, compared with seventy percent for a constant baseline. It missed all three failed containers. Showing that matters: a working training pipeline is not the same as a useful predictor.
+
+The optional Firebase connector is present but inactive. Next, I want feedback from scientists and field users on capture quality, relevant data, and practical usefulness. This prototype does not establish Wolbachia infection or dengue impact.
+
+## Matching screenshot edit
+
+The silent edit arranges owner-supplied screenshots; it is not a continuous live interaction recording. Synthetic/proxy and execution-source labels remain visible. It is ready for the owner's narration; final timing will follow that audio.
+
+| Batch / approximate time | Screen sequence | Evidence |
 | --- | --- | --- |
-| 0:00–0:20 | Overview and How to use | Three goals; prototype/synthetic labels |
-| 0:20–0:50 | Data & settings service result, then Your image tests → Count this image | Fresh computed estimate and actual Vercel/browser source; original estimate separate from human review |
-| 0:50–1:25 | Complete offline assets, disconnect/reopen, Run a new count, review/export | Actual disconnected execution and new time/source; local persistence, not an old saved answer |
-| 1:25–1:55 | Container QA synthetic examples and a selected observation | Origin, dates, unknown/zero, separately assessed outcome and source reference |
-| 1:55–2:20 | Prepared study result and synthetic ML comparison | Descriptive/check results; 60% model versus 70% constant baseline, three missed failures |
-| 2:20–2:45 | Inspection queue, evidence and Save inspection decision | Reviewer/reason/assignee/date; local record, no external assignment |
-| 2:45–3:00 | Guide, provider status and next validation work | Firebase inactive/unverified; real-photo/field evidence pending |
+| 1 / 0:00–0:58 | Welcome → service/network panel → offline worker eight → hosted eight after reconnecting | Phone screenshots; no claim of an owner laptop cold restart |
+| 2 / 0:58–1:56 | A1 marked five → A2 rejected regions → A2 saved human review → synthetic QA details and unknown outcomes | Calibration and abstention, not independent biological accuracy |
+| 3 / 1:56–2:54 | ML accuracy and missed failures → optional Firebase status → tab diagram / future feedback | Actual numeric fitting, weak result disclosed; inactive connector |
 
-## English narration
+The angled-ten case is skipped. No further photo capture is required. The supplied A2 history screenshot confirms one human review of five linked to analysis 0f2e2412. Another JSON export is optional backup, not needed for the video.
 
-### 0:00–0:20
+Record without music and leave a brief quiet moment at each end. Prefer natural speech to rushing. Finalise at no longer than three minutes; trim pauses or wording if needed. [Official video requirements](https://firebasehybridaihackathon.devpost.com/rules), rechecked 30 November 2026, specify a public YouTube link, up to three minutes, and English or English subtitles.
 
-Wolbachia Field Review explores three things: visible network and processing routes, traceable public-health observations, and useful local fallback when internet is unavailable. This is a research prototype. The examples and case charts you see are synthetic, rather than findings from a field deployment.
-
-### 0:20–0:50
-
-The browser's connection hint and a checked service response are separate. Here I request a new count of a generated bead image. The result identifies where processing happened, with marked regions and the original estimate. Human corrections preserve that result. This is computer vision for bead proxies.
-
-### 0:50–1:25 — only with matching disconnected footage
-
-After preparing this browser while connected, I disconnect and reopen the same application. A new count runs in the browser worker, without uploading the image. I can save a human review and export the record locally. This needs the previously prepared browser and profile. Reconnecting permits a hosted count again, but does not automatically synchronise these records to a shared database.
-
-### 1:25–1:55
-
-The public-health workspace keeps each observation's origin, time, source and stage context. Blank means unknown; zero means checked and none observed. Emergence and QA outcomes are separate assessments. These are synthetic rehearsal records. Bead counts do not become biological stages or establish infection or dengue impact.
-
-### 1:55–2:20
-
-Study plans preserve inputs, calculations and review comments. The numeric model is fitted locally and evaluated on held-out groups. This synthetic example scores sixty percent against a seventy percent constant baseline and misses three failures. That weakness stays visible; it is not a useful field predictor.
-
-### 2:20–2:45
-
-Inspection planning uses selected QA evidence and explicit rules. Suggestions keep their source revisions and reasons. A human records an accept, defer or dismiss decision with labels and dates. The audit preserves its history. Saving here sends no external assignment and does not authorise a mosquito release.
-
-### 2:45–3:00
-
-The guide explains each step. Firebase remains an inactive, unverified optional connector. The next work is real-photo references, the owner-operated checks and a practical field-workflow trial with appropriate domain review.
-
-## Alternative when disconnected footage is unavailable
-
-Replace the offline paragraph with this wording, showing the controlled test evidence or guide rather than staging an offline success:
-
-> Controlled browser tests verified prepared offline reopening, new worker counts, human review and export. This recording is connected; it does not demonstrate the owner's disconnected laptop run. That check remains pending. The guide shows how to prepare and repeat it later.
-
-Keep the visible wording **Controlled software test — owner laptop check pending**. Do not read the primary offline paragraph over connected footage or describe a device-only online run as an internet-disconnected test.
-
-The script targets a video no longer than three minutes; actual speech, pauses and footage must be timed during recording. Do not invent a final video URL. See the [draft fields](submission/devpost-draft.md) and [requirements check](wolbachia-step-7.md#contest-requirements-check).
+See [tab architecture](tab-process-architecture.md) and [Devpost text](submission/devpost-draft.md). Entrant details and publication/submission links remain unfilled until supplied/observed.

@@ -1,14 +1,15 @@
 # Wolbachia Field Review: demonstration and submission pack
 
-Prepared: 27 November 2026 (WIB). **Preparation is ready; no video has been recorded/uploaded and no contest entry has been submitted by this step.** Phone connected/offline/reconnection screenshots have since been supplied; the remaining owner checks stay pending.
+Prepared: 27 November 2026 (WIB). **Preparation is ready; no video has been recorded/uploaded and no contest entry has been submitted by this step.** Phone connected/offline/reconnection, A1/A2 photo/review, Container QA, numeric ML and welcome screenshots have since been supplied. The current short demo uses two photo cases; narration and publication remain pending.
 
 | Material | Use |
 | --- | --- |
 | [Evaluator instructions](evaluator-guide.md) | Public links, exact controls, expected results and evidence boundaries |
-| [Timed demo and English narration](../demo-outline.md) | A three-minute recording sequence; use only claims supported by the footage |
+| [Three English voice-note batches](../demo-outline.md) | Roughly one minute each, matched to supplied screenshots |
 | [Devpost draft](devpost-draft.md) | Copy-ready project description, technology disclosure and remaining fields |
 | [Owner recording checklist](recording-checklist.md) | The later record/upload/submit block and checks still outstanding |
 | [Owner phone evidence, 30 November](../mobile-owner-check-2026-11-30.md) | Supplied screenshot observations, offline mechanism and remaining test limits |
+| [Tab process architecture](../tab-process-architecture.md) | Separate image CV, structured QA, numeric ML and planning functions |
 | [Step 7 evidence](../wolbachia-step-7.md) | Test results, deployed source, live evaluator check and contest requirement gap |
 
 Start at the [public guide](https://workshop-ready-theta.vercel.app/#guide). The [source repository](https://github.com/wilisail/workshop-ready) is public and GitHub detects its MIT licence. No evaluator account, Firebase configuration or API key is required for the delivered small-counter workflow.

@@ -41,9 +41,9 @@ Scientific partnership is proposed, not established. Expert feedback may change 
 
 The owner has reduced the current exercise to two illustrative cases: BEAD A1, a normally lit five-seed image, and BEAD A2, a dark five-seed image. The angled ten-seed case is skipped. No additional photo case is required for this short personal learning demo.
 
-A1 has a stored default-setting refusal, a manually calibrated hosted count of five and a saved human review of five. A2 has three stored hosted refusals and a saved operator reference count of five. The A2 export has an empty human-review list: the saved manual value is a reference declaration, not yet a linked human-review/override entry.
+A1 has a stored default-setting refusal, a manually calibrated hosted count of five and a saved human review of five. The earlier A2 export has three hosted refusals, a reference count of five and no human-review entries. A later owner screenshot, supplied on 30 November, confirms **3 analyses · 1 human review**, human count five, linked to analysis 0f2e2412 with the low-light refusal/manual-count note. The manual-review step is now confirmed by that screenshot.
 
-To complete an explicit saved manual-review example, use Count & human review, enter Reviewed count 5 and a short note such as Automated count refused in low light; manual visible-object count 5, then Save human review. Export one final snapshot afterward if retaining that new review. The original failed analyses remain preserved.
+No additional image case or JSON export is needed for the screenshot demo. A final A2 export is optional backup after the saved review. The earlier exported record and the later screenshot have different capture times; the screenshot does not retroactively change the older JSON.
 
 A2's manual reference was entered after analyses existed, with blinding declared unknown and independence declared by the operator. A1 has no separate reference declaration. None of A2's automated attempts returned an accepted count, so its reference does not create a complete automated/reference pair. These records demonstrate calibration, abstention and operator entry, not independent biological or field accuracy. The original ten-photo protocol remains available as a future structured comparison.
 
@@ -71,7 +71,13 @@ Earlier exports are optional checkpoints. The numbered morning files are success
 
 For the video, a visible result, the separate saved review/history and one brief export action are sufficient to explain the workflow. There is no need to show or read the full JSON. Keep original photo files separately: these audits omit image bytes and are not a general restore/import format.
 
-## Remaining short demonstration
+## Supplied QA/ML screens and lighting shortcuts
+
+The owner supplied Container QA details, synthetic ML held-out comparison (60% versus 70%, three failures missed), prediction/missing-input tables and the welcome screen. These screenshots are available for the narrated learning demo. They do not add biological validation.
+
+Image review now includes Noon / bright and Night / low light starting buttons. They set dark foreground with thresholds 90 and 20 respectively, retain the area/size limits and do not run a count automatically. A1 also needed a selected area; A2's tested low-light settings still refused. These buttons reduce typing, not the need for better capture or expert-tested profiles. See the [tab architecture and preset boundary](tab-process-architecture.md).
+
+## Short demonstration screens
 
 | Screen | Minimal action | What it demonstrates |
 | --- | --- | --- |

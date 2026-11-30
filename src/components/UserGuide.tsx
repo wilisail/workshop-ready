@@ -27,6 +27,7 @@ export default function UserGuide({ onOpen }: { onOpen: (view: View) => void }) 
         <h2 id="guide-count">Count an example and record your review</h2>
         <p>Open <strong>Your image tests</strong>, click <strong>Load eight-bead example</strong>, then <strong>Count this image</strong>. Loading the example alone does not compute a count. <strong>Demo examples</strong> is a different tab with predefined estimates.</p>
         <p>Read the computed estimate, marked regions and actual source. <strong>Counted on Vercel</strong> means hosted processing. <strong>Counted in this browser</strong> means the small worker on this device. A failed hosted request can use that worker when your preference permits it.</p>
+        <p>For an uploaded dark-bead photo, <strong>Noon / bright</strong> and <strong>Night / low light</strong> provide brightness starting points. They keep your count area and size limits and apply only to the next requested run. They are not automatic object detection or validated capture profiles. In poor light, recapture or save a human review rather than repeatedly tuning a failed image.</p>
         <p>Check the image yourself. Enter <strong>Reviewed count</strong> and <strong>Reviewer label</strong>, then <strong>Save human review</strong>. Add a reason for a correction or rejection. The original computed estimate stays in history. Export the image records or audit to keep a copy.</p>
         {open('review', 'Open image tests')}
       </section></li>

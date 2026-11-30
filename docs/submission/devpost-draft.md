@@ -1,6 +1,6 @@
-# Devpost project draft
+# Devpost text to paste
 
-**Draft only. Not submitted.** The current prototype does not meet the required Firebase integration boundary recorded in [Step 7](../wolbachia-step-7.md#contest-requirements-check). Keep the provider disclosure intact. A portfolio description can use the same factual text without claiming Firebase contest eligibility.
+Updated 30 November 2026 (WIB). Copy the matching sections into the form. The final video URL and entrant/team fields remain to be completed; no submission is recorded yet.
 
 ## Project name
 
@@ -8,85 +8,75 @@ Wolbachia Field Review
 
 ## Tagline
 
-Cloud-first field review with offline bead counting.
+Cloud-first field review, local fallback, and human decisions kept visible.
 
 ## Inspiration
 
-The project explores how a public-health team could keep release-container observations, reference counts, review comments and inspection decisions understandable when connectivity varies. Its starting point is accountable record keeping: show what was observed, what remains unknown, where processing happened and which decisions a human recorded.
+Public-health field work can involve uneven connectivity, repeated observations and decisions that need a clear evidence trail. I wanted to learn how a browser tool could keep processing visible, preserve observations and human corrections, and continue useful work without internet after preparation.
 
-Published Wolbachia research informed the separation of container QA, laboratory infection evidence and epidemiological outcomes. It does not validate this prototype or imply affiliation, endorsement or an absence of existing programme data systems.
+Wolbachia research provides the public-health context. The project explores supporting collection/review tasks; it does not claim that counting more or fewer objects establishes dengue reduction.
 
 ## What it does
 
-A small computer-vision counter reads bead-proxy images in a Vercel Node function or a browser worker. The operator chooses the routing policy; saved results identify actual execution, settings and image fingerprints. Human corrections and rejections preserve the computed estimate.
+Image review saves a photo locally, counts bead/seed proxies using a small computer-vision method, and preserves the original result or refusal alongside human reviews. The normal route uses a Vercel Node function; an allowed fallback runs the same method in a browser worker. Prepared assets allow offline use in the same browser/profile. Reconnecting permits hosted processing without automatically synchronising records to a shared database.
 
-Uploaded images can carry separately obtained reference counts, methods, physical-unit references and amendment histories. The comparison report retains missing/excluded pairs, duplicate images, repeated units and method/settings groups. Generated examples remain outside prepared-photo measurements.
-
-The public-health workspace records dated QA observations with origin/source labels, stages and separately supported outcomes. Study plans retain fixed input snapshots and versioned reviews. A small logistic model demonstrates local fitting and held-out comparison with baselines. Inspection planning creates an evidence-linked, rule-based queue with recorded human decisions.
-
-After connected preparation, the app can reopen without internet, run the small worker, retain reviews and export locally. Reconnecting permits hosted computation again while records stay in that browser.
+Container QA is a separate structured workspace for source references, dates, stage counts, conditions, temperature provenance and separately supported later outcomes. Study & review preserves plans, fixed input snapshots and reviews. Trends & modelling fits a numeric logistic model and compares it with baselines on held-out groups. Inspection planning uses explicit rules and records human decisions.
 
 ## How we built it
 
-React and TypeScript provide the workbench, with Vite for the build. The same bounded colour/connected-components counter runs in a Node function and a Web Worker. A service worker caches versioned application assets. IndexedDB/local browser storage retains originals, analyses, QA/study/planning histories and preferences. CSV, JSON and Markdown exports keep their provenance and limitations.
+React, TypeScript and Vite provide the interface. A bounded colour/connected-components counter shares its implementation between Vercel CPU processing and a Web Worker. Service-worker caching supports prepared offline use. IndexedDB and local browser storage retain images, observations and histories; exports preserve their evidence.
 
-The image counter is classical computer vision, not a trained larvae detector or a language model. The separate numeric ML exercise fits logistic regression in TypeScript and evaluates later, held-out container groups against simple baselines.
+The image method is classical CV, with no learned image-detector weights. Numeric ML is a separate TypeScript logistic-regression implementation using earlier QA observations and later failed/satisfactory labels, grouped chronological evaluation and training-only preprocessing. The supplied example is synthetic; it does not train on uploaded seed photographs.
 
-## How Firebase AI Logic is used
+## Firebase AI Logic
 
-An optional image adapter and App Check code are retained, but **Firebase AI Logic is not configured or demonstrated in this delivery**. The default hosted method is Vercel CPU processing and its offline fallback is a browser CV worker. This is not a demonstration of Firebase hybrid generative inference or Gemini Nano execution. Retaining the adapter does not satisfy the contest's required integration.
+An optional Firebase AI Logic image adapter and App Check configuration point are implemented, but the demonstrated connector is inactive and unconfigured. No live Firebase inference or Gemini Nano execution is claimed. The demonstrated counting routes are Vercel and the browser worker.
 
 ## Challenges
 
-The Chrome-managed model path was unsuitable for the checked laptop. We reduced the image route to a small explicit method, separated execution from network hints, and tested genuine disconnected reopening rather than treating saved results as fresh computation.
+Running offline and producing reliable measurements are different tasks. The basic counter struggled with wood texture, container markings and low light. A restricted count area and adjusted threshold recovered a five-object example; the night photo still produced refusals and needed a human count.
 
-Another challenge was keeping evidence types distinct: generated fixtures, uploaded test images, prepared-photo references and operator-entered field observations must not silently become interchangeable.
+Bright/low-light buttons now reduce manual entry, but remain experimental starting points, not validated capture profiles. Better processing, capture guidance and testing with scientists and field users remain necessary.
 
 ## Accomplishments
 
-- Hosted/browser processing with explicit routing and retained result evidence.
-- Controlled offline reopening, fresh counting, human review, export, browser restart and reconnection.
-- Separate reference and review histories with visible missingness and exclusions.
-- A complete synthetic QA → study/model review → inspection-decision rehearsal with exported evidence and persistence checks.
-- A user walkthrough and public demo with no evaluator login requirement.
+- Owner phone screenshots show offline worker counting, saved reviews and a return to hosted counting.
+- An uploaded five-seed test retains its initial refusal, calibrated count of five and human confirmation.
+- The night photo preserves failed automated attempts and a saved manual review of five.
+- Synthetic Container QA and ML screens demonstrate observations, missingness, fitting and held-out evaluation.
+- The public app, source, guide and MIT licence are available without an evaluator account.
 
-These are software results. Actual prepared-photo accuracy, owner-laptop confirmation and practical field usefulness remain pending. The fixed synthetic model scores 60% accuracy versus a 70% constant baseline and misses three failed test containers; no predictive improvement is claimed.
-
-## Current testing scope
-
-Verification currently covers software behaviour and the cloud/offline review workflow. The physical-photo pilot evaluates the counting component only; separately obtained references and exported computed pairs are required before reporting its errors. Successful seed/bead-proxy tests do not establish biological image accuracy or public-health effectiveness.
-
-The public-health numeric ML is separate from the fixed-rule photo counter. Its synthetic example demonstrates fitting and evaluation, not useful field prediction. Published Wolbachia research informs the workflow's purpose and measurement requirements; it does not validate our counter, model or operational benefit. See the [testing scope and evidence boundaries](../photo-pilot-and-public-health-story.md#current-testing-scope-and-evidence-boundaries).
+These are software and illustrative proxy-test results, not biological validation or measured field benefit. The synthetic model scored 60% accuracy against a 70% constant baseline and missed all three failed test groups; no useful predictive improvement is claimed.
 
 ## What we learned
 
-Local execution and hosted execution are deployment choices; model learning is a different question. A useful prototype must also preserve uncertainty, the source of a count, repeated-unit structure and the reason for a human decision. A successful demonstration pipeline does not establish field validity.
+Compare a model with a simple baseline, not only with whether it runs. Keep failure, missing data and manual intervention visible. Local execution is useful, but a practical field tool also needs low operator effort, reliable capture and validation on the intended task.
 
 ## What's next
 
-Complete the deferred owner laptop/photo/workflow checks. Seek feedback and potential partnership with entomologists/vector-control scientists, public-health researchers and field staff. Scientific partnership is a proposed next step; no established collaboration, external validation or endorsement is claimed.
+Seek feedback and potential partnership with entomologists, public-health researchers and field staff. Review the real question, capture procedure, fields, reference methods and later outcome labels before evaluating a stronger image method or numeric model on relevant new data. Scientific partnership is proposed, not established.
 
-Use that feedback to review the operational question, observation fields, reference method, later outcome labels and evaluation design. Then agree on a relevant-data pilot, test an appropriate image method and numeric model against references/baselines, and measure workflow usefulness such as record completeness, checking time and review workload. Retain feedback, changes and unresolved questions alongside the protocol/model versions. Public-health impact requires its own evidence beyond software or proxy-count tests. The [scientific feedback plan](../photo-pilot-and-public-health-story.md#planned-scientific-partnership-and-feedback) details these steps.
-
-Shared storage, field-device ingestion, intranet deployment and provider activation are separate future work.
+Future usability extensions could explore delivery checks, central-kitchen handovers and school meal programme records. Photos could support visible quantity/condition review; food safety would still require appropriate measurements and expert procedures. These extensions are not implemented or validated here.
 
 ## Built with
 
 React; TypeScript; Vite; Node.js; Vercel; Web Workers; Service Workers; IndexedDB; classical computer vision; logistic regression.
 
-Firebase SDK/AI Logic/App Check: **retained optional adapter only, inactive/unverified**. Supabase: **not connected in this build**. No paid LLM API is required for the delivered demonstration.
+Optional Firebase SDK / AI Logic / App Check adapter: inactive in the demonstrated build. Supabase is not connected. No paid LLM API is required for the demonstrated small counter.
 
-## Existing work and contribution disclosure
+## Existing work and AI assistance
 
-This repository builds on an earlier WorkshopReady notes-prototype scaffold. The current Wolbachia dashboard, counting routes, offline preparation, reference reporting, QA/study/model/inspection workflow and walkthrough are described in the dated step notes and commit history. Legacy text-note code and documentation remain separate from the delivered dashboard. AI-assisted development used Codex. No measured user-adoption, field-deployment or external-validation claim is made. The owner must confirm any additional prior work, contributors and usage details before final submission.
+The repository began as an earlier WorkshopReady notes-prototype scaffold. The Wolbachia interface, counting routes, offline preparation, review/reference records, QA/study/model workflow, inspection planning and guide are the current project; dated notes and commits retain that history. AI-assisted development used Codex. No external scientific endorsement, adoption or field-deployment claim is made. Confirm any additional contributor or prior-work details in the entrant form.
 
-## Links and remaining form fields
+## Links / remaining fields
 
-- Demo: https://workshop-ready-theta.vercel.app/#overview
+- Try it: https://workshop-ready-theta.vercel.app/
 - Instructions: https://workshop-ready-theta.vercel.app/#guide
-- Repository: https://github.com/wilisail/workshop-ready
+- Source: https://github.com/wilisail/workshop-ready
 - Licence: MIT
-- Platform represented by this demonstration: Web browser. This does not assert compliance with the contest's required Web model integration.
-- Public YouTube video URL: **PENDING OWNER RECORDING/UPLOAD**
-- Entrant/team details: **OWNER TO COMPLETE**
+- Platform: Web
+- Public YouTube demo URL: **ADD FINAL VIDEO URL**
+- Entrant/team details: **COMPLETE WITH YOUR DETAILS**
 - Final submission URL/confirmation: **NOT SUBMITTED**
+
+The [official requirements](https://firebasehybridaihackathon.devpost.com/rules) were rechecked on 30 November 2026. The inactive connector does not establish the required Firebase runtime integration. Preserve the factual disclosure above; do not tick an assertion that contradicts it.
