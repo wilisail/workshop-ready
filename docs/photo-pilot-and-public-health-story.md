@@ -77,3 +77,41 @@ References:
 2. O'Neill et al., *Scaled deployment of Wolbachia to protect the community from dengue and other Aedes transmitted arboviruses*, Gates Open Research (2018), version 2, Quality assurance procedures and Monitoring. https://pmc.ncbi.nlm.nih.gov/articles/PMC6305154.2/
 
 This pilot is a software/measurement rehearsal, not a rearing or release protocol. Published sources inform the workflow without certifying this prototype or its example observations.
+
+## Future usability extensions
+
+**Status: proposed future work, not implemented or validated in the current release.** These extensions reuse the idea of photos tied to a physical unit, separate measurements and human review. They remain separate from the ten-photo Wolbachia bead pilot.
+
+### Goods deliveries, central kitchens and the school meal programme
+
+The first proposed question is: **Was the expected quantity delivered, with complete contents and acceptable visible packaging?**
+
+| Checkpoint | Photo evidence | Proposed cloud CV/OCR assistance | Operational purpose |
+| --- | --- | --- | --- |
+| Goods delivery to a warehouse, shop or field site | Visible units, item labels and packaging | Count visible packages, read labels and flag possible visible damage or leakage | Compare with the order and document discrepancies |
+| Ingredient reception at a central kitchen | Ingredient packages, batch/expiry labels and condition | Assist label transcription and flag missing information or visible packaging damage | Connect incoming ingredients to supplier and production batch |
+| Meal packing | Consistent overhead views of selected trays | Compare visible components with the planned menu and flag possible omissions | Support checks before dispatch |
+| Kitchen dispatch and school receipt | Matching shipment views at both ends | Compare recorded quantities, labels and visible condition | Document discrepancies during handover |
+| School meal programme receipt and serving | Received packages and selected meal samples | Assist checks of menu completeness, packaging and recorded arrival time | Give receiving staff a structured review record |
+
+Each record would need a delivery/batch ID, checkpoint, expected quantity or menu, observation time, operator, supporting measurements and final human decision. Repeated views remain linked to the same physical shipment. Sampled trays do not establish the condition of every meal.
+
+### Cloud-first processing and local fallback
+
+The current Vercel function and browser worker run the same small bead-counting method. They do not recognise general goods, food components or packaging defects.
+
+The extension would require task-specific detection/OCR and validation. While connected, cloud processing could compare findings with order/menu records. Offline, staff could preserve photos, measurements and manual checks, with unavailable analysis explicitly pending. An upload queue and shared batch records would support reconciliation after reconnecting; these capabilities are future work. Current records remain local to one browser. Any automated local fallback would need validation for its intended task.
+
+### Food inspection boundaries
+
+Photographs can support visible checks. They cannot establish absence of pathogens, allergens or chemical contamination, nor determine core temperature or exact nutritional content from appearance. Measured temperature, handling history, applicable tests and trained assessment remain separate evidence. WHO notes that contaminated food can appear, taste and smell unchanged: [food-safety guidance](https://www.who.int/europe/news-room/fact-sheets/item/public-health-advice-on-food-safety-during-summer).
+
+Proposed outputs should identify possible discrepancies for review. Food-safety and distribution decisions remain with responsible staff following their procedures.
+
+### Small future demonstration
+
+Use a labelled crate containing six sealed bottles or empty meal containers. Take three dispatch photos (overview, label and condition) and the same three views at receipt: **six photos per handover**. Use staged shortages or damaged empty outer packaging to test discrepancies. Record human references separately before computer analysis.
+
+Evaluate count/transcription errors, missed discrepancies, false alarms and time spent checking. This is a workflow pilot; it does not demonstrate reduced illness or certify food safety.
+
+Suggested narrative: **A phone-based inspection record connecting dispatch to receipt, helping staff document quantities, completeness, visible condition and measured checks while preserving evidence when connectivity drops.**
